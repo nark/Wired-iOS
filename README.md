@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This is an early trial of a Wired 2 client for iOS. It is kept for history and is no longer developed.**
+>
+> Wired 3 is on [wired.read-write.fr](https://wired.read-write.fr), with its [downloads](https://wired.read-write.fr/downloads/), its [documentation](https://wired.read-write.fr/docs/) and [the history of Wired](https://wired.read-write.fr/history/).
+
 # WiredSwift
 
 Wired for iOS is an implementation of the Wired 2.0 protocol written in Swift.
